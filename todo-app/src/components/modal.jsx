@@ -1,4 +1,5 @@
 import useTasks from "../hooks/useTasks";
+import { gradients } from "../lib/gradient";
 
 export function TaskModal({ task, mode, open, onClose }) {
   const { setTasks } = useTasks();
@@ -21,7 +22,8 @@ export function TaskModal({ task, mode, open, onClose }) {
     const formData = new FormData(e.target);
     const title = formData.get("title");
     const description = formData.get("description");
-    setTasks((prev) => [...prev, {id: prev.length + 1 ,title: title, description: description, isCompleted: false }]);
+    const gradientId = Math.floor(Math.random() * gradients.length);
+    setTasks((prev) => [...prev, {id: prev.length + 1 ,title: title, description: description, isCompleted: false, gradientId: gradientId }]);
     onClose();
   };
 

@@ -59,17 +59,17 @@ export default function Main() {
           </div>
 
           <button
-            className="rounded-md px-4 py-1 bg-blue-400 text-sm text-black ml-10"
+            className="rounded-md px-4 py-1 bg-blue-400 text-sm text-black ml-10 transition-all duration-200 hover:opacity-75 cursor-pointer"
             onClick={openAddModal}
           >
             Add Task
           </button>
         </div>
 
-        <div className=" p-2">
+        <div className="p-2">
           <Filtration filter={filter} setFilter={setFilter} />
         </div>
-        <div className="grid grid-cols-4 gap-4 mt-2 p-2">
+        <div className="grid grid-cols-4 gap-4 mt-2 p-2 w-fit">
           {filteredTasks.map((task) => (
             <Task
               key={task.id}

@@ -2,9 +2,9 @@ import "./App.css";
 import { TaskProvider } from "./contexts/task-context";
 import Main from "./pages/main";
 
-import { createBrowserRouter, RouterProvider } from "react-router";
+import { createHashRouter, RouterProvider } from "react-router";
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   {
     path: "/",
     element: <Main />,

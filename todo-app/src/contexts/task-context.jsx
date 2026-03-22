@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const TaskContext = React.createContext();
 
@@ -8,30 +8,35 @@ const sampleTasks = [
     title: "Buy groceries",
     description: "Milk, Bread, Eggs, Butter",
     isCompleted: false,
+    gradientId: 2,
   },
   {
     id: 2,
     title: "Finish project report",
     description: "Complete the final report for the project",
     isCompleted: true,
+    gradientId: 6,
   },
   {
     id: 3,
     title: "Call mom",
     description: "Check in with mom and see how she's doing",
     isCompleted: false,
+    gradientId: 8,
   },
   {
     id: 4,
     title: "Workout",
     description: "Go to the gym for a workout session",
     isCompleted: true,
+    gradientId: 10,
   },
   {
     id: 5,
     title: "Read a book",
     description: "Read 'The Great Gatsby' for book club",
     isCompleted: false,
+    gradientId: 1,
   },
 ];
 
@@ -48,11 +53,11 @@ function TaskProvider({ children }) {
 
   const saveTasks = (tasks) => {
     localStorage.setItem("tasks", JSON.stringify(tasks));
-  }
+  };
 
   React.useEffect(() => {
     const storedTasks = loadTasks();
-    if(storedTasks.length > 0) {
+    if (storedTasks.length > 0) {
       setTasks(storedTasks);
     }
   }, []);

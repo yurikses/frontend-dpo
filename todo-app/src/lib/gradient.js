@@ -1,0 +1,17 @@
+export const gradients = [
+  "bg-gradient-to-r from-purple-400 to-pink-500",
+  "bg-gradient-to-r from-cyan-400 to-blue-500",
+  "bg-gradient-to-r from-emerald-400 to-cyan-400",
+  "bg-gradient-to-r from-amber-200 to-yellow-400",
+  "bg-gradient-to-r from-rose-400 to-red-500",
+  "bg-gradient-to-r from-indigo-400 to-cyan-400",
+  "bg-gradient-to-r from-teal-400 to-emerald-500",
+  "bg-gradient-to-r from-fuchsia-500 to-pink-500",
+  "bg-gradient-to-r from-blue-600 to-violet-600",
+  "bg-gradient-to-r from-orange-400 to-rose-400",
+  "bg-gradient-to-r from-lime-400 to-green-500",
+  "bg-gradient-to-r from-yellow-400 to-orange-500",
+  "bg-gradient-to-r from-sky-400 to-indigo-500",
+  "bg-gradient-to-r from-violet-300 to-purple-400",
+  "bg-gradient-to-r from-slate-400 to-gray-500",
+];
